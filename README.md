@@ -43,7 +43,7 @@ BitTorrent Client -> [qBittorrent](https://github.com/qbittorrent/qBittorrent)
 
 2D Computer Graphics -> [Krita](https://github.com/KDE/krita) / [Clip Studio Paint](https://www.clipstudio.net) / [PhotoCraft](https://github.com/storytold/photocraft)
 
-Design Tools -> [Penpot](https://penpot.app) ☁️
+Design Tools -> [Penpot](https://penpot.app) ☁️ / [FigCraft](https://github.com/storytold/figcraft) 
 
 Code Editor -> [VSCodium](https://github.com/VSCodium/vscodium)
 
