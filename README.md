@@ -78,7 +78,7 @@ Remote Tools -> [RustDesk](https://github.com/rustdesk/rustdesk)
 
 Privacy Tools -> [O&O ShutUp10](https://www.oo-software.com/en/shutup10)
 
-Package Managers -> [UniGetUI](https://github.com/Devolutions/UniGetUI)
+Package Managers -> [UniGetUI](https://github.com/Devolutions/UniGetUI) / [WinGet](https://github.com/microsoft/winget-cli)
 
 
 ## Android Store
