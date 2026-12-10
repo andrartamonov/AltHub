@@ -70,7 +70,7 @@ AI Search -> [Scira](https://github.com/zaidmukaddam/scira) / [Perplexica](https
 
 Synchronization -> [Syncthing](https://github.com/syncthing/syncthing)
 
-Browser Forks -> [LibreWolf](https://librewolf.net) / [Ungoogled Chromium ](https://github.com/ungoogled-software/ungoogled-chromium)
+Browser Forks -> [LibreWolf](https://librewolf.net) / [Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium)
 
 Sandbox -> [Sandboxie](https://github.com/sandboxie-plus/Sandboxie) / [Firejail](https://github.com/netblue30/firejail) 🐧
 
