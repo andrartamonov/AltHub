@@ -113,7 +113,7 @@ Uninstaller -> [Canta](https://github.com/samolego/Canta)
 
 ## Operating Systems
 
-Linux -> [Ubuntu](https://en.wikipedia.org/wiki/Ubuntu) / [Zorin OS](https://en.wikipedia.org/wiki/Zorin_OS) / [Manjaro](https://en.wikipedia.org/wiki/Manjaro) / [Debian](https://en.wikipedia.org/wiki/Debian)
+Linux -> [Ubuntu](https://en.wikipedia.org/wiki/Ubuntu) / [Zorin OS](https://en.wikipedia.org/wiki/Zorin_OS) / [Debian](https://en.wikipedia.org/wiki/Debian) / [Manjaro](https://en.wikipedia.org/wiki/Manjaro)
 
 Android -> [LineageOS](https://www.lineageos.org) / [GrapheneOS](https://en.wikipedia.org/wiki/GrapheneOS)
 
