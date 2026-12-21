@@ -55,6 +55,8 @@ Communication -> [Signal](https://signal.org) / [Element](https://element.io) â˜
 
 Speech to Text -> [Handy](https://github.com/cjpais/Handy)
 
+Pomodoro Timer -> [Pomotroid](https://github.com/Splode/pomotroid)
+
 
 ## Advanced
 
